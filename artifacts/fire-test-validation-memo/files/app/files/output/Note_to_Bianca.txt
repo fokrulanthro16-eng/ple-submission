@@ -1,0 +1,7 @@
+Bianca — 
+
+I have reviewed the revised burn data and the companion simulation results. The revised single-point endurance of 129 min aligns well with the simulation’s prediction of 131 min. Under our validation procedure, this discrepancy is within the acceptance criterion and the combined validation uncertainty, and the model is therefore validated. 
+
+You can proceed with the language in the launch materials describing the simulation as "validated against the certified test" in the context of the Phase 1 thermal analysis. Note, however, that this does not constitute a WUI wildfire survival prediction; those claims remain outside the scope of this validation. 
+
+Gordon
